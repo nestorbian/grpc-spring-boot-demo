@@ -17,6 +17,8 @@
 
     <modules>
         <module>spring-boot-grpc-lib</module>
+        <module>local-server</module>
+        <module>local-client</module>
     </modules>
 
     <properties>
