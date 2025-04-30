@@ -1,7 +1,6 @@
 package org.nestor;
 
 
-import com.chenj.springbootgrpcclient.interceptor.LogGrpcInterceptor;
 import io.grpc.ClientInterceptor;
 import net.devh.boot.grpc.client.interceptor.GrpcGlobalClientInterceptor;
 import org.springframework.context.annotation.Configuration;

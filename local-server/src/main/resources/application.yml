@@ -6,4 +6,4 @@ grpc:
   server:
     port: 9898
 server:
-  port: 8080
+  port: 0
