@@ -18,6 +18,7 @@ public class GrpcServerService extends SimpleGrpc.SimpleImplBase {
     public void sayHello(HelloRequest request,
                          StreamObserver<HelloReply> responseObserver) {
         HelloReply reply = HelloReply.newBuilder().setMessage("你好， " + request.getName() + ", " + new Date()).build();
+        System.err.println(reply);
         responseObserver.onNext(reply);
         responseObserver.onCompleted();
     }

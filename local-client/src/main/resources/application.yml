@@ -10,6 +10,7 @@ grpc:
     local-grpc-server:
       # gRPC服务端地址
       address: 'static://127.0.0.1:9898'
+#      address: 'static://127.0.0.1:9898,127.0.0.1:9899'
       enableKeepAlive: true
       keepAliveWithoutCalls: true
       negotiationType: plaintext

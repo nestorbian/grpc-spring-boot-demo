@@ -19,6 +19,9 @@
         <module>spring-boot-grpc-lib</module>
         <module>local-server</module>
         <module>local-client</module>
+        <module>cloud-eureka</module>
+        <module>cloud-server-side</module>
+        <module>cloud-client-side</module>
     </modules>
 
     <properties>

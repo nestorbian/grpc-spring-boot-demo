@@ -1,0 +1,28 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: cloud-eureka
+
+eureka:
+  instance:
+    hostname: localhost
+    prefer-ip-address: true
+    # info 就是我们自己配置在配置文件中以 info 开头的配置信息
+    status-page-url-path: /actuator/info
+    # health 主要用来检查应用的运行状态，这是我们使用最高频的一个监控点。通常使用此接口提醒我们应用实例的运行状态，以及应用不”健康“的原因，比如数据库连接、磁盘空间不够等。
+    health-check-url-path: /actuator/health
+    lease-expiration-duration-in-seconds: 30
+    lease-renewal-interval-in-seconds: 30
+  client:
+    registerWithEureka: false
+    fetchRegistry: false
+    serviceUrl:
+      defaultZone: http://localhost:8085/eureka/
+  server:
+    enable-self-preservation: false
+#启用接口关闭 Spring Boot
+endpoints:
+  shutdown:
+    enabled: true

@@ -12,7 +12,7 @@ import org.springframework.stereotype.Service;
 public class GrpcClientService {
 
     @GrpcClient("local-grpc-server")
-    private SimpleGrpc.SimpleBlockingStub simpleStub;
+    private SimpleGrpc.SimpleBlockingStub simpleStub;// 不同bean赋值的是不同实例对象
 
     public String sendMessage(final String name) {
         try {
